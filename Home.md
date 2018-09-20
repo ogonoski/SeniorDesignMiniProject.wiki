@@ -36,6 +36,10 @@ The program then uses the car classifier to identify the car location in each fr
 
 ![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/code2.PNG)
 
+A test of an early version of our analysis program produced the frame shown below with the border lines and car dots displayed visually:
+
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/edited_frame.jpg)
+
 Should a display be used,  line 52 could be uncommented to display the edited frames, where each car should have a dot and the border lines are shown. In line 53, the total amount of cars present are calculated using counter, which calculates the number of cars present in a single frame. This total count and the frame number of the total count are written to the text file opened in line 25. The video analysis waits for the escape key to be pressed to stop. As an additional feature, our code runs automatically upon booting up the Raspberry Pi system. 
 
 ![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/code3.PNG)
