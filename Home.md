@@ -62,7 +62,7 @@ All work was done in cooperation with both partners contributing to the project 
 The basis for our use of OpenCV, our classifier, and a test video file came from the following project (Nantakaew): 
 https://raspberrypi4u.blogspot.com/2018/06/raspberry-pi-car-detection-with-opencv.html
 
-# Works Cited
+## Works Cited
 Projects.raspberrypi.org, Raspberry Pi Foundation, projects.raspberrypi.org/en/projects/getting-started-with-picamera/4.
 
 “Air Pollution: Current and Future Challenges.” EPA, Environmental Protection Agency, 22 Mar. 2018, www.epa.gov/clean-air-act-overview/air-pollution-current-and-future-challenges.
