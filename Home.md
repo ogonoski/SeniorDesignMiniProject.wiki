@@ -60,7 +60,7 @@ We have several recommendations for how to improve our system. While we tested t
 Our system was also only tested with videos taken as cars traveled towards or away from the camera, never across the field of view, under only two frame rates and resolutions. The system could also be more customizable or generalized for different camera resolutions and frame rates. A more accurate classifier could also improve the counting accuracy. An improved system would also be able to analyze live data accessed remotely through Bluetooth or WiFi.
 
 ## Individual Contribution 
-All work was done in cooperation with both partners contributing to the project fully and equally. 
+All work was done with both partners working simultaneously, each contributing to the project fully and equally. 
 
 ## References
 The basis for our use of OpenCV, our classifier, and a test video file came from the following project (Nantakaew): 
