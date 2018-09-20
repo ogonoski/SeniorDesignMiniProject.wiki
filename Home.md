@@ -30,21 +30,29 @@ The last functionality we implemented was connecting a laptop to our Pi through 
 ## Code 
 In lines 6-10, our code initializes the Pi Camera and sets its resolution and framerate. Lines 12-16 record a video to the file path shown and display a preview of the video should the system be connected to a display. The OpenCV library function VideoCapture() then breaks the video into frames for analysis in line 19.
 
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/code1.PNG)
+
 The program then uses the car classifier to identify the car location in each frame, as shown in line 38. A blue and green line are printed on each frame in lines 42 and 43. These lines serve as a reference point for when we count cars. A dot is placed in the bottom, right-hand corner of each car in line 46. When this dot passes through the frame’s region between the two drawn lines, a car is counted using counter. These lines are spaced so that in a video taken from the St. Mary’s bridge, no car’s dot passes through the region more than once. 
+
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/code2.PNG)
 
 Should a display be used,  line 52 could be uncommented to display the edited frames, where each car should have a dot and the border lines are shown. In line 53, the total amount of cars present are calculated using counter, which calculates the number of cars present in a single frame. This total count and the frame number of the total count are written to the text file opened in line 25. The video analysis waits for the escape key to be pressed to stop. As an additional feature, our code runs automatically upon booting up the Raspberry Pi system. 
 
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/code3.PNG)
 
 ## Results 
 We downloaded one highway video from the internet to test our analysis on. This video, combined with 5 fifteen-second videos we took using our video acquisition code, counted cars to travel through our region of interest for an accuracy of 62%. Approximately 10% of cars were counted as false positives, and the other approximately 28% of cars represent missed detections.
 
 Our file successfully writes the total car count vs. time data to a .txt file. To demonstrate this functionality, we created a graph of cars vs. time for a seven-second window after running our final code. 
 
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/output.PNG)
 
 
+![](https://github.com/ogonoski/SeniorDesignMiniProject/blob/master/graph.PNG)
 
 ## Future Improvements
 We have several recommendations for how to improve our system. While we tested the system by acquiring and analyzing fifteen-second videos, we would like to test the system by taking longer videos under different conditions. For instance, all of our videos were taken in daylight on the St. Mary’s bridge under no precipitation. The short length of the videos is due to the slow processing power of the Pi. A more successful system would be robust and capable of quickly analyzing longer videos for vehicles other than cars (e.g. trucks, trains, etc).
+
 Our system was also only tested with videos taken as cars traveled towards or away from the camera, never across the field of view, under only two frame rates and resolutions. The system could also be more customizable or generalized for different camera resolutions and frame rates. A more accurate classifier could also improve the counting accuracy. An improved system would also be able to analyze live data accessed remotely through Bluetooth or WiFi.
 
 ## Individual Contribution 
